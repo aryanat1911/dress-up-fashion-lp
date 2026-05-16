@@ -1,15 +1,16 @@
 # Cherry-pick conflict report
 
 Source repository: therohitmahar/pr-tracker
-Source pull requests: 11
-Source branches: added-pixby-script
+Source pull requests: 12,11,10
+Source branches: added-pixby-script,new-update
 Target repository: aryanat1911/dress-up-fashion-lp
-Target branch: main
+Target branch: cherry-pick/pr-11-to-main
 
-Conflicting commit: 9fea965370c56537fdd7e63c38b54cd2fe381b97
-Conflicting subject: [Update] added pixby script
+Conflicting commit: 717aa0aa7b9e34bc23e5efe88aa279d96ff7bd30
+Conflicting subject: chore: use latest pixby sdk script
 
-Conflicted files:
-- app/layout.tsx
+Files requiring decision:
+- app/layout.tsx: missing in target branch; decide whether to restore the source version
 
-Manual resolution is required. This branch was created so a draft pull request can be opened even though the cherry-pick stopped on the first conflicting commit.
+
+Manual resolution is required. The failed cherry-pick was aborted before this report was committed, so files from the failed commit were not accepted automatically.
